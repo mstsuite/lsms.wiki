@@ -1,4 +1,4 @@
-# Requirements
+## Requirements
 LSMS requires a Unix like environment (_e.g._ Linux or MacOS X) with C++ and Fortran compilers and the following libraries:
 
 * BLAS linear algebra library
@@ -6,5 +6,5 @@ LSMS requires a Unix like environment (_e.g._ Linux or MacOS X) with C++ and For
 * MPI message passing library for parallelization
 * CUDA optionally for GPU acceleration, the code can be built without it.
 
-# Compiling
+## Compiling
 Building LSMS uses `make` with the main `Makefile` in the top level directory of the distribution. This file includes a system specific file, `architecture.h`, that describes the specific environment. Examples for this file are provided in `architecture`.
