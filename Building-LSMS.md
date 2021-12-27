@@ -8,4 +8,8 @@ LSMS requires a Unix like environment (_e.g._ Linux or MacOS X) with C++ and For
 * **Future:** [OWL](https://github.com/yingwaili/OWL) (Oak Ridge Wang-Landau package) for Monte-Carlo simulations. 
 
 ## Compiling
-Building LSMS uses `make` with the main `Makefile` in the top level directory of the distribution. This file includes a system specific file, `architecture.h`, that describes the specific environment. Examples for this file are provided in `architecture`.
+There are two options for building LSMS: Using `CMake` or the provided `Makefile`.
+
+Building LSMS using `make` with the main `Makefile` in the top level directory of the distribution requires manual configuration. This includes a system specific file, `architecture.mk`, that describes the specific environment. Examples for this file are provided in `architecture`.
+
+To build LSMS using `cmake`, it is recommended to create a build directory outside of the source distribution. For the system specific configuration, toolchain files are provided in the `toolchain` directory.
